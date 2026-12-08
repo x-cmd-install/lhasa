@@ -38,22 +38,22 @@ Total: **9,152** lines of code across **86** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 109 · **Forks**: 22 · **Open issues**: 49 · **Contributors**: 12
+- **Stars**: 109 · **Forks**: 23 · **Open issues**: 49 · **Contributors**: 12
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 20 · **Open PRs**: 1 · **Closed issues**: 35 · **Open issues**: 14 · **Commits**: 563
+- **Releases**: 14 · **Merged PRs**: 20 · **Open PRs**: 3 · **Closed issues**: 35 · **Open issues**: 14 · **Commits**: 563
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 0 | 2 | 1 | 0 |
-| 90d | 2026-09-07 | 0 | 0 | 0 | 2 | 1 | 0 |
-| last180d | 2026-06-09 | 1 | 0 | 0 | 2 | 1 | 0 |
-| 360d | 2025-12-11 | 1 | 0 | 0 | 5 | 1 | 0 |
-| last720d | 2024-12-16 | 2 | 1 | 0 | 10 | 4 | 74 |
+| 30d | 2026-11-08 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 2 | 2 | 1 | 0 |
+| 90d | 2026-09-09 | 0 | 0 | 2 | 2 | 1 | 0 |
+| last180d | 2026-06-11 | 1 | 0 | 2 | 2 | 1 | 1 |
+| 360d | 2025-12-13 | 1 | 0 | 2 | 5 | 1 | 10 |
+| last720d | 2024-12-18 | 2 | 1 | 2 | 10 | 4 | 74 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for lhasa lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:52:33Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:18:37Z._
